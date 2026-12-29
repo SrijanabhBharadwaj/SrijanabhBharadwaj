@@ -33,6 +33,14 @@ Most of my work spans AI/ML pipelines and full-stack web apps — built on Windo
 
 ### Let's connect!
 
-* **LinkedIn:** `https://www.linkedin.com/in/srijanabh-bharadwaj`
-* **Email:** `srijanabh09@gmail.com`
-* **Portfolio:** `portfolio-2-oz3y0dx8i-srijanabhbharadwajs-projects.vercel.app`
+<p>
+  <a href="https://www.linkedin.com/in/srijanabh-bharadwaj" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:srijanabh09@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://portfolio-2-oz3y0dx8i-srijanabhbharadwajs-projects.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" />
+  </a>
+</p>
