@@ -15,6 +15,6 @@ Glad you made it here! I'm **Srijanabh** — a B.Tech CSE (AI & ML) student buil
 
 ### Let's connect!
 
-* **LinkedIn:** `https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME`
+* **LinkedIn:** `https://www.linkedin.com/in/srijanabh-bharadwaj`
 * **Email:** `srijanabh09@gmail.com`
 * **Portfolio:** `https://YOUR-PORTFOLIO-LINK`
