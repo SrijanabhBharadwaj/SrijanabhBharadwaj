@@ -4,7 +4,11 @@
   <img src="https://komarev.com/ghpvc/?username=SrijanabhBharadwaj&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </div>
 
-Glad you made it here! I'm **Srijanabh** — a B.Tech CSE (AI & ML) student building RAG pipelines, explainable computer vision models, and full-stack apps.
+Glad you made it here! I’m Srijanabh — a CSE (AI & ML) student and developer trying to build software that actually holds up outside tutorials.
+
+I enjoy turning “this could be better” into working products — from explainable deep learning models and RAG pipelines to clean, responsive interfaces that users don’t hate. Basically, I like solving real-world problems with code that thinks a little and stays reliable under pressure.
+
+Currently diving deeper into Computer Vision, Explainable AI, and hybrid RAG systems… because if software can reason, why settle for static?
 
 ### Tech Stack
 
